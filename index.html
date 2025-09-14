@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Feira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <h1>Total: <span id="h1Total">0</span></h1>
+        <input type="text" id="totalPlaceholder" placeholder="Cálculo..." readonly>
+        
+        <section>
+            <div class="div_valor">
+                <Label id="label-08" class="label_quantidade">0</Label>
+                <Label class="label_preco">08</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(8)" class="bt">
+                    <input type="button" value="+" onclick="mais(8)" class="bt">
+                </div>
+            </div>
+            
+            <div class="div_valor">
+                <Label id="label-10" class="label_quantidade">0</Label>
+                <Label class="label_preco">10</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(10)" class="bt">
+                    <input type="button" value="+" onclick="mais(10)" class="bt">
+                </div>
+            </div>
+
+            <div class="div_valor">
+                <Label id="label-12" class="label_quantidade">0</Label>
+                <Label class="label_preco">12</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(12)" class="bt">
+                    <input type="button" value="+" onclick="mais(12)" class="bt">
+                </div>
+            </div>
+
+            <div class="div_valor">
+                <Label id="label-15" class="label_quantidade">0</Label>
+                <Label class="label_preco">15</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(15)" class="bt">
+                    <input type="button" value="+" onclick="mais(15)" class="bt">
+                </div>
+            </div>
+
+            <div class="div_valor">
+                <Label id="label-20" class="label_quantidade">0</Label>
+                <Label class="label_preco">20</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(20)" class="bt">
+                    <input type="button" value="+" onclick="mais(20)" class="bt">
+                </div>
+            </div>
+
+            <div class="div_valor">
+                <Label id="label-23" class="label_quantidade">0</Label>
+                <Label class="label_preco">23</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(23)" class="bt">
+                    <input type="button" value="+" onclick="mais(23)" class="bt">
+                </div>
+            </div>
+
+            <div class="div_valor">
+                <Label id="label-25" class="label_quantidade">0</Label>
+                <Label class="label_preco">25</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(25)" class="bt">
+                    <input type="button" value="+" onclick="mais(25)" class="bt">
+                </div>
+            </div>
+            
+            <div class="div_valor">
+                <Label id="label-28" class="label_quantidade">0</Label>
+                <Label class="label_preco">28</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(28)" class="bt">
+                    <input type="button" value="+" onclick="mais(28)" class="bt">
+                </div>
+            </div>
+            
+            <div class="div_valor">
+                <Label id="label-38" class="label_quantidade">0</Label>
+                <Label class="label_preco">38</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(38)" class="bt">
+                    <input type="button" value="+" onclick="mais(38)" class="bt">
+                </div>
+            </div>
+
+            <div class="div_valor">
+                <Label id="label-40" class="label_quantidade">0</Label>
+                <Label class="label_preco">40</Label>
+                <div>
+                    <input type="button" value="-" onclick="menos(40)" class="bt">
+                    <input type="button" value="+" onclick="mais(40)" class="bt">
+                </div>
+            </div>
+
+        </section>
+
+        <button onclick="calcular()" class="btn" id="btnCalcular">CALCULAR</button></BR>
+        <button onclick="limpar()" class="btn" id="btnLimpar">LIMPAR</button>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
